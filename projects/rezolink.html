@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezolink · Hassane Samandoulgou</title>
+<meta name="description" content="Une classe numérique qui fonctionne sans internet : un poste héberge un espace de travail et les membres le rejoignent par le réseau local pour partager cours, fichiers et devoirs.">
+<meta property="og:title" content="Rezolink · Hassane Samandoulgou">
+<meta property="og:description" content="Une classe numérique qui fonctionne sans internet : un poste héberge un espace de travail et les membres le rejoignent par le réseau local pour partager cours, fichiers et devoirs.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f2a23">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a23'/%3E%3Crect x='5' y='5' width='22' height='22' rx='4' fill='none' stroke='%23d9a85b' stroke-width='2'/%3E%3Ccircle cx='10' cy='10' r='2' fill='%23d9a85b'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html#top"><span class="brand-mark">HS</span>Hassane Samandoulgou</a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="../index.html#projets">Projets</a>
+      <a href="../index.html#competences">Compétences</a>
+      <a href="../index.html#a-propos">À propos</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="../assets/cv/CV_Hassane_Samandoulgou.pdf" download>CV</a>
+    </nav>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Changer de thème"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="p-hero" id="top">
+  <div class="wrap">
+    <a class="text-link back" href="../index.html#projets">Tous les projets</a>
+    <div class="p-hero-grid">
+      <div>
+        <p class="p-kind">Multiplateforme · Flutter + Rust<span class="p-date">Depuis octobre 2026</span></p>
+        <h1 class="p-title">Rezolink</h1>
+        <p class="p-status">En cours de développement</p>
+        <p class="p-summary">Une classe numérique qui fonctionne sans internet : un poste héberge un espace de travail et les membres le rejoignent par le réseau local pour partager cours, fichiers et devoirs.</p>
+        
+        <p class="stack">Flutter, Rust, flutter_rust_bridge, Réseau local, Chiffrement</p>
+        <div class="btn-row"><a class="btn btn-primary" href="#demo">Voir la démo</a></div>
+      </div>
+      <div class="p-cover p-cover-video"><video controls preload="metadata" playsinline poster="../assets/rezolink/cover.svg" aria-label="Vidéo de présentation de Rezolink"><source src="../assets/rezolink/presentation.mp4" type="video/mp4"></video></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="presentation">
+  <div class="wrap">
+    <div class="section-head"><h2>Présentation</h2></div>
+    <div class="overview"><div class="prose"><p>Rezolink s'adresse aux écoles et aux groupes qui n'ont pas d'accès internet fiable. Un appareil, le Master, héberge un espace ; les autres appareils le rejoignent simplement en étant sur le même réseau local.</p><p>L'interface est développée en Flutter et tout le cœur (réseau, chiffrement, stockage) est écrit en Rust, relié à l'interface par flutter_rust_bridge. Chaque étape est validée par des tests automatiques côté Rust, puis par un test à l'écran.</p></div><div><p class="aside-title">En bref</p><ul class="keypoints"><li>Aucun internet nécessaire</li><li>Échanges chiffrés</li><li>Sauvegarde protégée par mot de passe</li><li>Cible Windows, Android, iOS et Linux</li></ul></div></div>
+  </div>
+</section>
+<section class="section" id="architecture">
+  <div class="wrap">
+    <div class="section-head"><h2>Architecture</h2><p>Comment les briques du système communiquent.</p></div>
+    <div class="chain"><div class="node"><h3>Interface Flutter</h3><p>Les écrans de l'application, identiques sur toutes les plateformes.</p></div><div class="link" aria-hidden="true"><span>flutter_rust_bridge</span></div><div class="node"><h3>Cœur Rust</h3><p>Réseau, chiffrement des échanges et des secrets stockés, gestion des espaces.</p></div><div class="link" aria-hidden="true"><span>Réseau local</span></div><div class="node"><h3>Appareils des membres</h3><p>Ils rejoignent l'espace du Master et reçoivent cours et fichiers.</p></div></div><p class="chain-note">Le protocole d'échange entre appareils est décrit dans un contrat qui évolue avec chaque fonctionnalité.</p>
+  </div>
+</section>
+<section class="section" id="fonctionnalites">
+  <div class="wrap">
+    <div class="section-head"><h2>Fonctionnalités</h2></div>
+    <ul class="features"><li><h3>Espaces de travail</h3><p>Le Master crée un espace ; les membres le rejoignent sur le réseau local.</p></li><li><h3>Espaces éducation</h3><p>Supports de cours et devoirs, réservés aux espaces de type éducation.</p></li><li><h3>Partage de fichiers</h3><p>Les fichiers circulent entre appareils sans passer par internet.</p></li><li><h3>Sécurité</h3><p>Échanges chiffrés et secrets chiffrés sur le disque.</p></li><li><h3>Export et import d'un espace</h3><p>Sauvegarde complète protégée par mot de passe, pour changer de PC sans rien perdre.</p></li><li><h3>Tenue en charge</h3><p>Comportement testé avec de nombreux membres connectés.</p></li></ul>
+  </div>
+</section>
+<section class="section" id="technologies">
+  <div class="wrap">
+    <div class="section-head"><h2>Technologies</h2></div>
+    <dl class="specs"><div class="spec"><dt>Interface</dt><dd>Flutter, Dart</dd></div><div class="spec"><dt>Cœur</dt><dd>Rust, flutter_rust_bridge, Chiffrement</dd></div><div class="spec"><dt>Plateformes visées</dt><dd>Windows, Android, iOS, Linux</dd></div></dl>
+  </div>
+</section>
+<section class="section" id="demo">
+  <div class="wrap">
+    <div class="section-head"><h2>Démonstration</h2><p>Le projet en fonctionnement.</p></div>
+    <div class="video"><video controls preload="metadata" playsinline poster="../assets/rezolink/cover.svg"><source src="../assets/rezolink/demo.mp4" type="video/mp4">Votre navigateur ne lit pas les vidéos HTML5. <a href="../assets/rezolink/demo.mp4">Télécharger la vidéo</a>.</video></div>
+  </div>
+</section>
+<section class="section" id="bilan">
+  <div class="wrap"><div class="closing"><div><h3>Prochaines évolutions</h3><ul class="keypoints"><li>Choix du logo et de l'identité visuelle</li><li>Publication sur Windows, Android, iOS et Linux</li></ul></div><div class="prose"><h3>En conclusion</h3><p>Rezolink combine développement multiplateforme, programmation réseau et sécurité pour répondre à un besoin concret : apprendre ensemble, même sans internet.</p></div></div></div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <nav class="pager" aria-label="Autres projets">
+      <a href="healthai.html"><small>Projet précédent</small><strong>HealthAI</strong></a>
+      <a class="next" href="electrostock.html"><small>Projet suivant</small><strong>ElectroStock</strong></a>
+    </nav>
+  </div>
+</section>
+</main>
+<dialog class="lightbox" id="lightbox" aria-label="Image agrandie">
+  <button class="icon-btn" type="button" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+</dialog>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Hassane Samandoulgou · Rezolink</span>
+    <span><a href="mailto:kadersamandoulgou15@gmail.com">kadersamandoulgou15@gmail.com</a></span>
+  </div>
+</footer>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

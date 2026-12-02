@@ -50,6 +50,8 @@ puis aller sur http://localhost:8000.
 - E-mail : kadersamandoulgou15@gmail.com
 - LinkedIn : https://www.linkedin.com/in/hassane-samandoulgou-aab834370
 - GitHub : https://github.com/SamKader
+- YouTube : https://www.youtube.com/@samandoulgou-q5q
+- TikTok : https://www.tiktok.com/@VOTRE_COMPTE
 
 ## Licence
 

@@ -40,11 +40,12 @@
       <div>
         <p class="p-kind">Multiplateforme · Flutter + Rust<span class="p-date">Depuis octobre 2026</span></p>
         <h1 class="p-title">Rezolink</h1>
-        <p class="p-status">En cours de développement</p>
+        <p class="p-status">Disponible en téléchargement</p>
         <p class="p-summary">Une classe numérique qui fonctionne sans internet : un poste héberge un espace de travail et les membres le rejoignent par le réseau local pour partager cours, fichiers et devoirs.</p>
         
         <p class="stack">Flutter, Rust, flutter_rust_bridge, Réseau local, Chiffrement</p>
-        <div class="btn-row"><a class="btn btn-primary" href="#demo">Voir la démo</a></div>
+        <div class="btn-row"><a class="btn btn-primary" href="https://github.com/SamKader/rezolink/releases/latest" target="_blank" rel="noopener noreferrer">Télécharger Rezolink</a><a class="btn btn-ghost" href="#demo">Voir la démo</a></div>
+        <p class="dl-note">Windows, Android et Linux. Sur Windows, SmartScreen peut afficher un avertissement : cliquez sur «&nbsp;Informations complémentaires&nbsp;» puis «&nbsp;Exécuter quand même&nbsp;».</p>
       </div>
       <div class="p-cover p-cover-video"><video controls preload="metadata" playsinline poster="../assets/rezolink/cover.svg" aria-label="Vidéo de présentation de Rezolink"><source src="../assets/rezolink/presentation.mp4" type="video/mp4"></video></div>
     </div>
@@ -53,7 +54,7 @@
 <section class="section" id="presentation">
   <div class="wrap">
     <div class="section-head"><h2>Présentation</h2></div>
-    <div class="overview"><div class="prose"><p>Rezolink s'adresse aux écoles et aux groupes qui n'ont pas d'accès internet fiable. Un appareil, le Master, héberge un espace ; les autres appareils le rejoignent simplement en étant sur le même réseau local.</p><p>L'interface est développée en Flutter et tout le cœur (réseau, chiffrement, stockage) est écrit en Rust, relié à l'interface par flutter_rust_bridge. Chaque étape est validée par des tests automatiques côté Rust, puis par un test à l'écran.</p></div><div><p class="aside-title">En bref</p><ul class="keypoints"><li>Aucun internet nécessaire</li><li>Échanges chiffrés</li><li>Sauvegarde protégée par mot de passe</li><li>Cible Windows, Android, iOS et Linux</li></ul></div></div>
+    <div class="overview"><div class="prose"><p>Rezolink s'adresse aux écoles et aux groupes qui n'ont pas d'accès internet fiable. Un appareil, le Master, héberge un espace ; les autres appareils le rejoignent simplement en étant sur le même réseau local.</p><p>L'interface est développée en Flutter et tout le cœur (réseau, chiffrement, stockage) est écrit en Rust, relié à l'interface par flutter_rust_bridge. Chaque étape est validée par des tests automatiques côté Rust, puis par un test à l'écran.</p></div><div><p class="aside-title">En bref</p><ul class="keypoints"><li>Disponible sur Windows, Android et Linux</li><li>Aucun internet nécessaire</li><li>Échanges chiffrés</li><li>Sauvegarde protégée par mot de passe</li></ul></div></div>
   </div>
 </section>
 <section class="section" id="architecture">
@@ -65,13 +66,13 @@
 <section class="section" id="fonctionnalites">
   <div class="wrap">
     <div class="section-head"><h2>Fonctionnalités</h2></div>
-    <ul class="features"><li><h3>Espaces de travail</h3><p>Le Master crée un espace ; les membres le rejoignent sur le réseau local.</p></li><li><h3>Espaces éducation</h3><p>Supports de cours et devoirs, réservés aux espaces de type éducation.</p></li><li><h3>Partage de fichiers</h3><p>Les fichiers circulent entre appareils sans passer par internet.</p></li><li><h3>Sécurité</h3><p>Échanges chiffrés et secrets chiffrés sur le disque.</p></li><li><h3>Export et import d'un espace</h3><p>Sauvegarde complète protégée par mot de passe, pour changer de PC sans rien perdre.</p></li><li><h3>Tenue en charge</h3><p>Comportement testé avec de nombreux membres connectés.</p></li></ul>
+    <ul class="features"><li><h3>Espaces de travail</h3><p>Le Master crée un espace ; les membres le rejoignent sur le réseau local.</p></li><li><h3>Espaces éducation</h3><p>Supports de cours et devoirs, réservés aux espaces de type éducation.</p></li><li><h3>Partage de fichiers</h3><p>Les fichiers circulent entre appareils sans passer par internet.</p></li><li><h3>Sécurité</h3><p>Échanges chiffrés et secrets chiffrés sur le disque.</p></li><li><h3>Export et import d'un espace</h3><p>Sauvegarde complète protégée par mot de passe, pour changer de PC sans rien perdre.</p></li><li><h3>Tenue en charge</h3><p>Comportement testé avec de nombreux membres connectés.</p></li><li><h3>Partage de connexion du PC enseignant</h3><p>Les appareils connectés au point d'accès Wi-Fi du PC peuvent rejoindre l'espace ; si le pare-feu Windows les bloque, Rezolink le détecte et corrige en un clic.</p></li></ul>
   </div>
 </section>
 <section class="section" id="technologies">
   <div class="wrap">
     <div class="section-head"><h2>Technologies</h2></div>
-    <dl class="specs"><div class="spec"><dt>Interface</dt><dd>Flutter, Dart</dd></div><div class="spec"><dt>Cœur</dt><dd>Rust, flutter_rust_bridge, Chiffrement</dd></div><div class="spec"><dt>Plateformes visées</dt><dd>Windows, Android, iOS, Linux</dd></div></dl>
+    <dl class="specs"><div class="spec"><dt>Interface</dt><dd>Flutter, Dart</dd></div><div class="spec"><dt>Cœur</dt><dd>Rust, flutter_rust_bridge, Chiffrement</dd></div><div class="spec"><dt>Plateformes</dt><dd>Windows (installateur et version portable), Android, Linux (.deb), iOS prévu</dd></div></dl>
   </div>
 </section>
 <section class="section" id="demo">
@@ -81,7 +82,7 @@
   </div>
 </section>
 <section class="section" id="bilan">
-  <div class="wrap"><div class="closing"><div><h3>Prochaines évolutions</h3><ul class="keypoints"><li>Choix du logo et de l'identité visuelle</li><li>Publication sur Windows, Android, iOS et Linux</li></ul></div><div class="prose"><h3>En conclusion</h3><p>Rezolink combine développement multiplateforme, programmation réseau et sécurité pour répondre à un besoin concret : apprendre ensemble, même sans internet.</p></div></div></div>
+  <div class="wrap"><div class="closing"><div><h3>Prochaines évolutions</h3><ul class="keypoints"><li>Version iOS</li><li>Choix du logo et de l'identité visuelle</li></ul></div><div class="prose"><h3>En conclusion</h3><p>Rezolink combine développement multiplateforme, programmation réseau et sécurité pour répondre à un besoin concret : apprendre ensemble, même sans internet.</p><a class="btn btn-primary" href="https://github.com/SamKader/rezolink/releases/latest" target="_blank" rel="noopener noreferrer">Télécharger Rezolink</a></div></div></div>
 </section>
 <section class="section">
   <div class="wrap">

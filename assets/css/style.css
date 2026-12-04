@@ -534,3 +534,13 @@ h1, h2, h3 { margin: 0; line-height: 1.1; font-stretch: 110%; }
 .about-langs { color: var(--muted); font-size: 1rem !important; }
 .about-langs strong { color: var(--text); margin-right: .6rem; }
 @media (max-width: 640px) { .p-date { display: block; margin: .2rem 0 0; } }
+
+/* Note sous le bouton de téléchargement */
+.dl-note { color: var(--muted); font-size: .88rem; line-height: 1.5; max-width: 52ch; margin: 1rem 0 0; }
+
+/* Deux vidéos côte à côte (ex. deux versions d'un projet) */
+.video-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.video-item { margin: 0; }
+.video-item .video { max-width: none; }
+.video-item figcaption { margin-top: .7rem; font-weight: 650; }
+@media (max-width: 760px) { .video-pair { grid-template-columns: 1fr; gap: 2rem; } }
